@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(PYTHONPATH=src python3 -m mini_haiosa.api.server)",
+      "Bash(curl -s http://127.0.0.1:8090/health)",
+      "Bash(curl -s \"http://127.0.0.1:8090/api/output/dashboard\")",
+      "Bash(python3 -c \"import sys, json; d=json.load\\(sys.stdin\\); print\\('keys:', list\\(d.keys\\(\\)\\)\\); print\\('latest:', d['metadata']['latest_snapshot_date']\\); print\\('entities:', sum\\(len\\(v\\) for v in d['tables']['current_entities'].values\\(\\)\\)\\); print\\('recs:', len\\(d['tables']['recommendations']\\)\\)\")",
+      "Bash(npx next *)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/**)",
+      "Bash(brew --version)",
+      "Bash(brew install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"home: %{http_code}\\\\n\" http://127.0.0.1:3000/)",
+      "Bash(curl -s -o /dev/null -w \"control-tower: %{http_code}\\\\n\" http://127.0.0.1:3000/control-tower)",
+      "Bash(curl -s -o /dev/null -w \"actions: %{http_code}\\\\n\" http://127.0.0.1:3000/actions)",
+      "Bash(curl -s -o /dev/null -w \"timeline: %{http_code}\\\\n\" http://127.0.0.1:3000/timeline)",
+      "Bash(curl -s \"http://127.0.0.1:3000/api/state/current\")",
+      "Bash(python3 -c \"import sys, json; d=json.load\\(sys.stdin\\); print\\('source:', d['source']\\); print\\('entities:', len\\(d['entities']\\)\\); print\\('summary keys:', list\\(d['summary'].keys\\(\\)\\)\\); print\\('first entity:', d['entities'][0]['name'], '->', d['entities'][0]['state'], d['entities'][0]['latestRecommendation']\\)\")",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill *)",
+      "Bash(lsof -ti:8090)",
+      "Bash(awk -F',' 'NR>1 && NR<=10 {print $1, \"|\", $63, $64, $65, $66}' \"/Users/cashify/Desktop/Lyzr Agent/data/raw/amazon_input_source_28d_15120.csv\")",
+      "Bash(PYTHONPATH=src python3 -m mini_haiosa.orchestration.run_pipeline)",
+      "Bash(curl -s http://127.0.0.1:3000/)"
+    ]
+  }
+}

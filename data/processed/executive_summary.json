@@ -1,0 +1,182 @@
+{
+  "snapshot_date": "2026-04-25",
+  "entity_count": 150,
+  "recommendation_count": 106,
+  "transition_count": 26,
+  "state_counts": {
+    "STRONG": 33,
+    "STABLE": 58,
+    "AT_RISK": 59
+  },
+  "action_counts": {
+    "INVESTIGATE": 22,
+    "PAUSE": 20,
+    "RESTOCK": 20,
+    "FIX_LISTING": 20,
+    "REDUCE_SPEND": 3,
+    "PROMOTE": 8,
+    "SCALE": 12,
+    "PROTECT": 1
+  },
+  "top_risks": [
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0012",
+      "entity_name": "Lush Curtain Ridge",
+      "overall_label": "AT_RISK",
+      "overall_score": 2.1
+    },
+    {
+      "entity_type": "SKU",
+      "entity_id": "LD-WIN-0012",
+      "entity_name": "Lush Curtain Ridge",
+      "overall_label": "AT_RISK",
+      "overall_score": 2.1
+    },
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0014",
+      "entity_name": "Lush Valance Sage",
+      "overall_label": "AT_RISK",
+      "overall_score": 2.1
+    },
+    {
+      "entity_type": "SKU",
+      "entity_id": "LD-VAL-0014",
+      "entity_name": "Lush Valance Sage",
+      "overall_label": "AT_RISK",
+      "overall_score": 2.1
+    },
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0015",
+      "entity_name": "Lush Coverlet Dune",
+      "overall_label": "AT_RISK",
+      "overall_score": 2.1
+    }
+  ],
+  "top_opportunities": [
+    {
+      "entity_type": "CAMPAIGN",
+      "entity_id": "CMP-0025-AUTO",
+      "entity_name": "Lush Coverlet Briar | Discovery Engine",
+      "action": "PROMOTE",
+      "priority": "P2",
+      "confidence_score": 0.91
+    },
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0025",
+      "entity_name": "Lush Coverlet Briar",
+      "action": "PROMOTE",
+      "priority": "P2",
+      "confidence_score": 0.91
+    },
+    {
+      "entity_type": "CAMPAIGN",
+      "entity_id": "CMP-0025-MANUAL",
+      "entity_name": "Lush Coverlet Briar | Performance Core",
+      "action": "PROMOTE",
+      "priority": "P2",
+      "confidence_score": 0.91
+    },
+    {
+      "entity_type": "CAMPAIGN",
+      "entity_id": "CMP-0025-VIDEO",
+      "entity_name": "Lush Coverlet Briar | Brand Acceleration",
+      "action": "PROMOTE",
+      "priority": "P2",
+      "confidence_score": 0.91
+    },
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0024",
+      "entity_name": "Lush Valance Kora",
+      "action": "PROMOTE",
+      "priority": "P2",
+      "confidence_score": 0.91
+    }
+  ],
+  "recent_transitions": [
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0011",
+      "dimension": "marketplace_position",
+      "direction": "unfavorable",
+      "magnitude": "minor",
+      "current_label": "CRITICAL"
+    },
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0017",
+      "dimension": "pricing_margin_health",
+      "direction": "unfavorable",
+      "magnitude": "moderate",
+      "current_label": "CRITICAL"
+    },
+    {
+      "entity_type": "ASIN",
+      "entity_id": "B0HAI0030",
+      "dimension": "demand_health",
+      "direction": "unfavorable",
+      "magnitude": "minor",
+      "current_label": "AT_RISK"
+    },
+    {
+      "entity_type": "SKU",
+      "entity_id": "LD-BED-0011",
+      "dimension": "marketplace_position",
+      "direction": "unfavorable",
+      "magnitude": "minor",
+      "current_label": "CRITICAL"
+    },
+    {
+      "entity_type": "SKU",
+      "entity_id": "LD-SHE-0017",
+      "dimension": "pricing_margin_health",
+      "direction": "unfavorable",
+      "magnitude": "moderate",
+      "current_label": "CRITICAL"
+    },
+    {
+      "entity_type": "SKU",
+      "entity_id": "LD-SHO-0030",
+      "dimension": "demand_health",
+      "direction": "unfavorable",
+      "magnitude": "minor",
+      "current_label": "AT_RISK"
+    },
+    {
+      "entity_type": "CAMPAIGN",
+      "entity_id": "CMP-0003-AUTO",
+      "dimension": "pricing_margin_health",
+      "direction": "unfavorable",
+      "magnitude": "moderate",
+      "current_label": "STABLE"
+    },
+    {
+      "entity_type": "CAMPAIGN",
+      "entity_id": "CMP-0003-AUTO",
+      "dimension": "promotion_health",
+      "direction": "unfavorable",
+      "magnitude": "minor",
+      "current_label": "STABLE"
+    },
+    {
+      "entity_type": "CAMPAIGN",
+      "entity_id": "CMP-0004-MANUAL",
+      "dimension": "demand_health",
+      "direction": "unfavorable",
+      "magnitude": "minor",
+      "current_label": "STRONG"
+    },
+    {
+      "entity_type": "CAMPAIGN",
+      "entity_id": "CMP-0004-MANUAL",
+      "dimension": "pricing_margin_health",
+      "direction": "favorable",
+      "magnitude": "minor",
+      "current_label": "STABLE"
+    }
+  ]
+}

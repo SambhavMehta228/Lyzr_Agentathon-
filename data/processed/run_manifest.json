@@ -1,0 +1,21 @@
+{
+  "input_path": "/Users/cashify/Desktop/Lyzr Agent/data/raw/amazon_input_source_28d_15120.csv",
+  "output_dir": "/Users/cashify/Desktop/Lyzr Agent/data/processed",
+  "row_counts": {
+    "raw_rows": 15120,
+    "snapshots": 4200,
+    "state_history": 4200,
+    "current_state": 150,
+    "transitions": 1344,
+    "recommendations": 106
+  },
+  "artifacts": {
+    "state_history": "/Users/cashify/Desktop/Lyzr Agent/data/processed/state_history.csv",
+    "current_state": "/Users/cashify/Desktop/Lyzr Agent/data/processed/current_state.csv",
+    "transitions": "/Users/cashify/Desktop/Lyzr Agent/data/processed/state_transitions.csv",
+    "recommendations": "/Users/cashify/Desktop/Lyzr Agent/data/processed/recommendations.csv",
+    "executive_summary": "/Users/cashify/Desktop/Lyzr Agent/data/processed/executive_summary.json",
+    "dashboard_payload": "/Users/cashify/Desktop/Lyzr Agent/data/processed/dashboard_payload.json",
+    "run_manifest": "/Users/cashify/Desktop/Lyzr Agent/data/processed/run_manifest.json"
+  }
+}
